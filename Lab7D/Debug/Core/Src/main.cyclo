@@ -1,0 +1,11 @@
+../Core/Src/main.c:83:13:Accel_WriteReg	1
+../Core/Src/main.c:91:16:Accel_ReadReg	1
+../Core/Src/main.c:101:13:Accel_Init	3
+../Core/Src/main.c:134:13:LEDs_SetDirection	6
+../Core/Src/main.c:169:5:main	5
+../Core/Src/main.c:240:6:SystemClock_Config	3
+../Core/Src/main.c:286:13:MX_I2C1_Init	2
+../Core/Src/main.c:320:13:MX_I2S3_Init	2
+../Core/Src/main.c:354:13:MX_SPI1_Init	2
+../Core/Src/main.c:392:13:MX_GPIO_Init	1
+../Core/Src/main.c:493:6:Error_Handler	1
